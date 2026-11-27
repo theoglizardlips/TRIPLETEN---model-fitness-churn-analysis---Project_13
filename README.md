@@ -32,4 +32,5 @@ The goal of this project is to analyze member behavior, evaluate churn drivers, 
 ├── .gitattributes
 ├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+└── requirements.txt
