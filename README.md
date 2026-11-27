@@ -34,3 +34,8 @@ The goal of this project is to analyze member behavior, evaluate churn drivers, 
 ├── LICENSE
 ├── README.md
 └── requirements.txt
+
+## License & Data Attribution
+
+- **Code & Analysis:** Licensed under the MIT License.
+- **Dataset:** The Model Fitness gym member dataset was provided as part of the TripleTen Data Analysis program and is omitted from this repository to respect course material boundaries.

@@ -159,5 +159,5 @@ cython_debug/
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
 
-# csv folder contains proprietary TripleTen Files, which shouldn't be shared
+# TripleTen Proprietary Course Material
 /csv/
